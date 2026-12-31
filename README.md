@@ -51,7 +51,7 @@ Both VMs are connected on an isolated internal network (`redblue-lab`) so the la
 This project was built strictly in an isolated, offline lab environment for educational purposes as part of an internship. All techniques were performed only against intentionally vulnerable systems (DVWA) owned and controlled by the author. None of these techniques should be used against systems without explicit authorization.
 
 #  Author
-Rekhanjali koya
+Shivani gupta
 HACKTECH Internship Project
 
 
