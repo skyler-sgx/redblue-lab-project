@@ -52,6 +52,5 @@ This project was built strictly in an isolated, offline lab environment for educ
 
 #  Author
 Shivani gupta
-HACKTECH Internship Project
 
 
